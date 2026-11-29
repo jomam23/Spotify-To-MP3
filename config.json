@@ -1,0 +1,25 @@
+
+{
+    "download": {
+        "format": "flac",
+        "quality": "192",
+        "output_folder": "downloads",
+        "overwrite": false,
+        "embed_metadata": true,
+        "embed_thumbnail": true
+    },
+
+    "ffmpeg": {
+        "location": "C:/ffmpeg/bin"
+    },
+
+    "youtube": {
+        "search_limit": 1,
+        "search_suffix": "Official Audio",
+        "quiet": true
+    },
+
+    "spotify": {
+        "max_tracks": null
+    }
+}
