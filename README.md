@@ -4,6 +4,7 @@
 **A Python-based Spotify playlist audio downloader.**
 
 Spotify To MP3 retrieves track information from Spotify playlists, searches YouTube for matching audio sources, and uses FFmpeg to convert audio into MP3 files.
+For some reason one of the LIBs dont work on any machines other than mine
 
 ## Features
 
