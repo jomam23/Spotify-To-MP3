@@ -87,7 +87,7 @@ Some configurable options include:
 | Search suffix | Customise YouTube search terms |
 | Search limit | Set the number of search results |
 
-See `config.example.json` for an example configuration.
+See `config.json` for an example configuration.
 
 ## Technologies Used
 
